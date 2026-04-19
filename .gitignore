@@ -1,0 +1,33 @@
+# Python virtual environment
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+.Python
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# dbt artifacts and logs
+logs/
+.target/
+dbt_modules/
+.demo_dbt_snowfalke.log
+
+demo_dbt_snowfalke/logs/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db

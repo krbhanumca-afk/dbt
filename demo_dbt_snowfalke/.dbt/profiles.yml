@@ -1,0 +1,13 @@
+demo_dbt_snowfalke:
+  outputs:
+    dev:
+      account: '1'
+      database: demo_db
+      password: dev
+      role: demo
+      schema: demo_schema
+      threads: 1
+      type: snowflake
+      user: dev
+      warehouse: demo_wh
+  target: dev
